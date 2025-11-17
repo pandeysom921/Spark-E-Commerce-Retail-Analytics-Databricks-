@@ -1,0 +1,30 @@
+[
+  {
+    "file_path": "/Volumes/capstone/default/capstone_volume/accounts.json",
+    "table_name": "accounts",
+    "format": "json",
+    "schema": "capstone_bronze",
+    "target_table": "capstone.capstone_bronze.accounts"
+  },
+  {
+    "file_path": "/Volumes/capstone/default/capstone_volume/branches.json",
+    "table_name": "branches",
+    "format": "json",
+    "schema": "capstone_bronze",
+    "target_table": "capstone.capstone_bronze.branches"
+  },
+  {
+    "file_path": "/Volumes/capstone/default/capstone_volume/customers (1).csv",
+    "table_name": "customers",
+    "format": "csv",
+    "schema": "capstone_bronze",
+    "target_table": "capstone.capstone_bronze.customers"
+  },
+  {
+    "file_path": "/Volumes/capstone/default/capstone_volume/transactions.csv",
+    "table_name": "transactions",
+    "format": "csv",
+    "schema": "capstone_bronze",
+    "target_table": "capstone.capstone_bronze.transactions"
+  }
+]
